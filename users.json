@@ -1,0 +1,14 @@
+{
+    "Member": {
+        "hash": "$2y$10$r.DXnzdYOMHG4y4kHsN8GO\/N1QFK14F40VM0OmngDMTgrYYejxUue",
+        "role": "user"
+    },
+    "Google": {
+        "hash": "$2y$10$329gWULFipZg96V1uQ4Kpe4Zm8XjZS0sGKClwqF6cksWjfTChPXdC",
+        "role": "IT"
+    },
+    "adminhkt": {
+        "hash": "$2y$10$qF7NQvfWbbsME5C\/rpiVQeA00uHqDzRwwfoiezKX.\/zM.\/qcmKzhy",
+        "role": "IT"
+    }
+}

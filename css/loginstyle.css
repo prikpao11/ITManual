@@ -1,0 +1,155 @@
+/* =========================
+   GLOBAL
+========================= */
+*{
+    box-sizing:border-box;
+}
+
+:root {
+  --radius: 16px;
+  --transition: 0.3s ease;
+}
+
+body {
+  --bg-main: #0f0f0f;
+  --bg-card: #1a1a1a;
+  --text-main: #f2f2f2;
+  --border-color: #2a2a2a;
+
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container{
+    width:850px;
+    height:500px;
+    background:var(--bg-card);
+    border-radius:var(--radius);
+    display:flex;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,0.9);
+}
+
+/* =========================
+   LEFT PANEL
+========================= */
+.left{
+    width:50%;
+    background:#111;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+    border-right:1px solid var(--border-color);
+}
+
+.left img{
+    width:200px;
+    border-radius:12px;
+    margin-bottom:20px;
+    filter:grayscale(100%);
+}
+
+.left h1{
+    margin:10px 0 5px;
+}
+
+.left p{
+    color:#aaa;
+    font-size:14px;
+}
+
+/* =========================
+   RIGHT PANEL
+========================= */
+.right{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-form{
+    width:100%;
+    max-width:350px;
+}
+
+.login-form h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* =========================
+   INPUT
+========================= */
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid var(--border-color);
+    border-radius:8px;
+    background:#121212;
+    color:white;
+    outline:none;
+    transition:var(--transition);
+}
+
+input:focus{
+    border:1px solid #ffffff;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.button-row{
+    display:flex;
+    gap:12px;
+    margin-top:4px;
+}
+
+.btn{
+    flex:1;
+    padding:14px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:var(--transition);
+    text-align:center;
+    text-decoration:none;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    user-select:none;
+}
+
+.btn-primary{
+    border:none;
+    background:#e6e6e6;
+    color:black;
+}
+
+.btn-primary:hover{
+    background:#ffffff;
+}
+
+.btn-secondary{
+    border:1px solid var(--border-color);
+    background:#e6e6e6;
+    color:Black;
+}
+
+.btn-secondary:hover{
+    border-color:#ffffff;
+}
